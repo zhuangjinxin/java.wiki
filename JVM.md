@@ -1,3 +1,0 @@
-jmap
-jstate
-jconsole
